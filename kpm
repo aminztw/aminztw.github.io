@@ -1,0 +1,3 @@
+#!/bin/sh
+set -eu
+/var/local/kmc/bin/kpm add-repo "https://raw.githubusercontent.com/aminztw/koreader-tategumi/koreader-tw/product/kpm-tw/manifest.json"
