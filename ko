@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+URL="https://github.com/aminztw/koreader-tategumi/releases/latest/download/install-kindle.sh"
+FALLBACK="https://raw.githubusercontent.com/aminztw/koreader-tw/product/scripts/install-kindle.sh"
+(curl -fsSL --retry 3 --connect-timeout 20 "${URL}" || curl -fsSL --retry 3 --connect-timeout 20 "${FALLBACK}") | sh -s -- "$@"
